@@ -1,0 +1,14 @@
+# Copie para /etc/docker-backup.conf (ou aponte a variável CONFIG para outro arquivo)
+
+# Backup
+DESTINO=/var/backups/docker
+RETENCAO=7
+
+# Verificação de serviços
+CONTAINERS="n8n waha mysql"
+URLS="http://localhost:5678/healthz http://localhost:3000/api/sessions"
+DISCO_MAX=85
+DISCO_CAMINHO=/
+
+# Opcional: webhook que recebe {"texto": "..."} quando algo falha (por exemplo, um workflow do n8n que manda no WhatsApp)
+WEBHOOK_URL=
